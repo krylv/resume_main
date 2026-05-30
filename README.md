@@ -1,1 +1,1 @@
-![Резюме Frontend Middle Developer](resume_main.pdf)
+![Резюме Frontend Middle Developer](resume_1.png)
