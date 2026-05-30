@@ -1,0 +1,1 @@
+![Резюме Frontend Middle Developer](resume_main.pdf)
